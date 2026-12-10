@@ -60,7 +60,7 @@ wheels = [
 
 [[package]]
 name = "valkyrja-ci-ruff"
-version = "26.0.37"
+version = "26.0.38"
 source = { editable = "." }
 
 [package.dev-dependencies]
