@@ -1,6 +1,11 @@
 # Release Notes for 26.x
 
-## [Unreleased](https://github.com/valkyrjaio/ci-ruff-python/compare/v26.0.41...26.x)
+## [Unreleased](https://github.com/valkyrjaio/ci-ruff-python/compare/v26.0.42...26.x)
+
+## [v26.0.42](https://github.com/valkyrjaio/ci-ruff-python/compare/v26.0.41...v26.0.42) - 2026-12-17
+
+* [Workflow] ci: Update .github workflow refs to v26.28.1 by [@valkyrja-volundr](https://github.com/valkyrja-volundr)[bot] in https://github.com/valkyrjaio/ci-ruff-python/pull/97
+* [Dependency] build: Update Python dependencies by [@valkyrja-volundr](https://github.com/valkyrja-volundr)[bot] in https://github.com/valkyrjaio/ci-ruff-python/pull/96
 
 ## [v26.0.41](https://github.com/valkyrjaio/ci-ruff-python/compare/v26.0.40...v26.0.41) - 2026-12-16
 
