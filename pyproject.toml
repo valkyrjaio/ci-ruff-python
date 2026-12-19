@@ -1,6 +1,6 @@
 [project]
 name = "valkyrja-ci-ruff"
-version = "26.0.43"
+version = "26.0.44"
 description = "Shared Ruff configuration and the copyright header injector for Valkyrja Python projects"
 readme = "README.md"
 license = "MIT"
