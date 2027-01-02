@@ -12,5 +12,5 @@ from typing import Final
 class RuffInfo:
     """Package version metadata, updated by the release workflow."""
 
-    VERSION: Final[str] = "26.0.48"
-    VERSION_BUILD_DATE_TIME: Final[str] = "January 1 2027 11:40:38 MST"
+    VERSION: Final[str] = "26.0.49"
+    VERSION_BUILD_DATE_TIME: Final[str] = "January 2 2027 10:17:45 MST"
